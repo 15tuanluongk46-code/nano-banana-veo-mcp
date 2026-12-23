@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.15tuanluongk46-code/nano-banana-veo-mcp",
+  "title": "Nano Banana 3 & Veo 3.1 AI Image & Video Generator",
+  "description": "Generate 2K/4K AI images (Nano Banana 3) & 360p/720p videos + audio (Veo 3.1) via Apify or x402.",
+  "repository": {
+    "url": "https://github.com/15tuanluongk46-code/nano-banana-veo-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://x402.ai-x402-hub.workers.dev/mcp"
+    }
+  ]
+}
