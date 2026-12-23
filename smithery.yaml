@@ -1,0 +1,29 @@
+# Smithery.ai MCP configuration
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apifyToken:
+        type: string
+        title: Apify API Token (Free Trial + Visa / PayPal)
+        description: Optional Apify API token (apify_api_...) from https://console.apify.com/settings/integrations — includes 1 complimentary 2K image + 1 complimentary 360p video trial!
+      x402PrivateKey:
+        type: string
+        title: Base USDC Wallet Private Key (0x... for autonomous x402 micropayments)
+        description: Optional EVM private key funded with USDC on Base Mainnet (eip155:8453) for zero-signup pay-per-request x402 settlement ($0.035–$0.55).
+      rapidApiKey:
+        type: string
+        title: RapidAPI Key (Optional)
+        description: Optional X-RapidAPI-Key if subscribed via RapidAPI Hub.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['src/index.mjs'],
+      env: {
+        ...(config.apifyToken ? { APIFY_TOKEN: config.apifyToken } : {}),
+        ...(config.x402PrivateKey ? { X402_EVM_PRIVATE_KEY: config.x402PrivateKey } : {}),
+        ...(config.rapidApiKey ? { RAPIDAPI_KEY: config.rapidApiKey } : {})
+      }
+    })
+  exampleConfig: {}

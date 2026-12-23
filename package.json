@@ -1,0 +1,48 @@
+{
+  "name": "nano-banana-veo-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Google Nano Banana 3 (2K/4K AI Image Generation & Multi-Image Editing) and Veo 3.1 / Flow Omni 1.2 Flash (360p/720p AI Video Generation with Native Audio). Supports Free Trial & Card billing via Apify, RapidAPI, and autonomous Base USDC x402 micropayments.",
+  "type": "module",
+  "license": "MIT",
+  "author": "ai-x402-hub",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/15tuanluongk46-code/nano-banana-veo-mcp.git"
+  },
+  "homepage": "https://x402.ai-x402-hub.workers.dev/x402/catalog",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-image-generator",
+    "ai-video-generator",
+    "nano-banana-3",
+    "gemini-flash-image",
+    "veo-3-1",
+    "text-to-video",
+    "image-to-video",
+    "x402",
+    "apify",
+    "claude",
+    "cursor"
+  ],
+  "bin": {
+    "nano-banana-veo-mcp": "./src/index.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/index.mjs",
+    "build": "node --check src/index.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "viem": "^2.23.0"
+  }
+}
