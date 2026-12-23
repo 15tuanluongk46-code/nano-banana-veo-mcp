@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://glama.ai/mcp/servers/15tuanluongk46-code/nano-banana-veo-mcp"><img src="https://glama.ai/mcp/servers/15tuanluongk46-code/nano-banana-veo-mcp/badge" alt="Glama MCP Server" /></a>
+  <a href="https://glama.ai/mcp/servers/15tuanluongk46-code/nano-banana-veo-mcp"><img src="https://glama.ai/mcp/servers/15tuanluongk46-code/nano-banana-veo-mcp/badges/score.svg" alt="Glama MCP Server" /></a>
   <a href="https://registry.modelcontextprotocol.io/v0/servers?search=nano-banana-veo-mcp"><img src="https://img.shields.io/badge/MCP_Registry-Active-brightgreen" alt="Official MCP Registry" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
 </p>
