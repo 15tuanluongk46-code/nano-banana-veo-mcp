@@ -1,5 +1,7 @@
 # Nano Banana 3 & Veo 3.1 AI Image & Video Generator — MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-15tuanluongk46-code-nano-banana-veo-mcp-da057b51/badge.svg)](https://www.tensorblock.co/mcp/servers/github-15tuanluongk46-code-nano-banana-veo-mcp-da057b51)
+
 <p align="center">
   <img src="assets/logo.png" width="140" height="140" alt="Nano Banana 3 & Veo 3.1 MCP Logo" />
 </p>
