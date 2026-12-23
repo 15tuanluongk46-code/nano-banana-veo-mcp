@@ -1,5 +1,15 @@
 # Nano Banana 3 & Veo 3.1 AI Image & Video Generator — MCP Server
 
+<p align="center">
+  <img src="assets/logo.png" width="140" height="140" alt="Nano Banana 3 & Veo 3.1 MCP Logo" />
+</p>
+
+<p align="center">
+  <a href="https://glama.ai/mcp/servers/15tuanluongk46-code/nano-banana-veo-mcp"><img src="https://glama.ai/mcp/servers/15tuanluongk46-code/nano-banana-veo-mcp/badge" alt="Glama MCP Server" /></a>
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=nano-banana-veo-mcp"><img src="https://img.shields.io/badge/MCP_Registry-Active-brightgreen" alt="Official MCP Registry" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
+</p>
+
 Generate & edit **2K / 4K PNG images** (**Google Nano Banana 3 Studio** & **Gemini 3.1 Flash Image / Nano Banana 2**) and render **360p SD / 720p HD MP4 videos with native synchronized audio** (**Google Flow Omni 1.2 Flash 3–15s** & **Veo 3.1 Lite**) directly inside **Claude Desktop, Cursor, Windsurf, Cline, Roo Code, and autonomous AI Agents**!
 
 - **Zero Google Cloud / Vertex AI setup required**
@@ -76,6 +86,14 @@ Connect instantly to our Cloudflare Edge Streamable HTTP MCP endpoint (`< 25ms` 
 - **Apify Video Actor:** https://apify.com/fateful_longhorn/veo-3-1-ai-video-generator
 - **x402 Public Catalog:** https://x402.ai-x402-hub.workers.dev/x402/catalog
 - **Remote HTTP MCP Endpoint:** https://x402.ai-x402-hub.workers.dev/mcp
+
+---
+
+## Browse & Test Online on Glama
+
+You can inspect this server's schemas and test it directly in your browser on **[Glama MCP Directory](https://glama.ai/mcp/servers/15tuanluongk46-code/nano-banana-veo-mcp)** (see all [Glama MCP Servers](https://glama.ai/mcp/servers)):
+- Browse all 4 tool definitions, input schemas, and automated security/quality scores
+- Test tool calls online before installing using the **[Glama MCP Inspector](https://glama.ai/mcp/inspector)**
 
 ## License
 
