@@ -82,6 +82,7 @@ Connect instantly to our Cloudflare Edge Streamable HTTP MCP endpoint (`< 25ms` 
 | **Veo 3.1 Lite Cinema Video** | **`720p` HD** · `4 / 6 / 8s` | **`$0.45`** | **`$0.60`** |
 
 ### Official Storefronts & Endpoints
+- **Telegram 24/7 AI Studio Bot (No-Code · 6 Languages · Crypto Auto-Pay & $0.05 Free Trial):** https://t.me/VeoBananaAI_bot
 - **Apify Image Actor:** https://apify.com/fateful_longhorn/nano-banana-3-ai-image-generator
 - **Apify Video Actor:** https://apify.com/fateful_longhorn/veo-3-1-ai-video-generator
 - **x402 Public Catalog:** https://x402.ai-x402-hub.workers.dev/x402/catalog
